@@ -1,0 +1,25 @@
+[project]
+name = "pocket-tts-agent"
+version = "0.1.0"
+description = "Thin agent wrapper around pocket-tts for cached model and voice state."
+readme = "README.md"
+requires-python = ">=3.10"
+license = { text = "MIT" }
+authors = [
+  { name = "Contributors" }
+]
+dependencies = [
+  "pocket-tts",
+  "scipy",
+  "numpy",
+  "pypdf"
+]
+
+[project.optional-dependencies]
+dev = [
+  "pytest"
+]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+addopts = "-q"

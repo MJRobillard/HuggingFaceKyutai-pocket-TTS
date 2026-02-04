@@ -1,0 +1,31 @@
+# Data and Directories
+data/
+output/
+cloned_voices/
+__pycache__/
+
+# Document patterns
+*pdfs*
+
+# Audio Files (Common Formats)
+*.wav
+*.mp3
+*.m4a
+*.ogg
+*.flac
+*.aac
+*.wma
+*.m4b
+
+# Model Weights and Voice States
+*.pt
+*.safetensors
+*.bin
+*.ckpt
+
+# Environment & OS
+.venv/
+env/
+.env
+.DS_Storesrc/pocket_tts_agent.egg-info/
+*.pdf
